@@ -1,6 +1,6 @@
 # Web-Traffic-Logs-Analysis
 
-A comprehensive analysis project of Apache web server traffic logs using data analytics and visualization techniques.
+A comprehensive analysis project of Apache web server traffic logs using data analytics and visualization techniques through splunk.
 
 ## Overview
 
@@ -15,10 +15,10 @@ This repository contains a complete pipeline for analyzing and visualizing Apach
 
 ## Key Features
 
-- ✅ Apache log parsing and processing
-- ✅ Traffic pattern analysis
-- ✅ Performance metrics visualization
-- ✅ Data-driven insights and reporting
+- Apache log parsing and processing
+- Traffic pattern analysis
+- Performance metrics visualization
+- Data-driven insights and reporting
 
 ## Dataset
 
@@ -63,16 +63,6 @@ This project demonstrates:
 - Log file analysis and preprocessing techniques
 - Data visualization best practices
 - Server traffic pattern recognition
-- Business intelligence from web server metrics
 
-## Author
 
-**Mithun1694**
 
-## License
-
-This project is open source and available for educational and analytical purposes.
-
----
-
-*Last Updated: 2026-02-22*
